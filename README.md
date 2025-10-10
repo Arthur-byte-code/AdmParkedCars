@@ -3,7 +3,7 @@
 Este projeto é um aplicativo mobile desenvolvido com **React Native (Expo)** e **Firebase Firestore**.
 OBS: Muitas coisas ditas para criar, já estão feitas no repositório. Mas resolvi manter o passo a passo, para caso queira criar do Zero. Caso seja um completo iniciante, instale  Node.js e Pesquise como iniciar um projeto react native.
 
-**Funções: 
+**Funções:** 
 Ele permite o cadastro, pesquisa, atualização e exclusão de veículos estacionados, com armazenamento em nuvem.
 
 As **chaves de acesso (API keys)** ficam protegidas em um arquivo `.env`, e um arquivo intermediário chamado **`firebaseConfig.js`** é usado para importar essas variáveis de forma segura — evitando expor diretamente informações sensíveis no código-fonte.
